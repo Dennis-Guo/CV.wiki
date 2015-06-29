@@ -1,52 +1,64 @@
-郭旦怀  简历
+# 简历
 
-郭旦怀，男， 1973年11月生，博士，副研究员，硕士生导师。中国科学院计算机网络信息中心科学数据中心 大数据技术研究部主管。研究方向：时空大数据分析、数据挖掘、数据分析与可视化。研究兴趣主要包括大规模高性能地理计算、时空大数据、商业智能大数据和公共卫生大数据分析等；
+郭旦怀，男，博士，副研究员，硕士生导师。中国科学院计算机网络信息中心科学数据中心 大数据技术研究部主管。研究方向：时空大数据分析、数据挖掘、数据分析与可视化。研究兴趣主要包括大规模高性能地理计算、时空大数据、商业智能大数据和公共卫生大数据分析等；
 先后主持国家自然科学基金面上项目、国家自然科学基金重大研究计划培育项目、科技部火炬计划子课题和中科院十二五信息化项目子课题等。自2009年以来共指导、辅助指导研究生10余名。指导学生参加ACM GIS Cup2014国际竞赛包揽前两名，在Lancet, Nature Communication, PLOS One, CEUS等国际期刊、顶级会议和国内重要刊物发表学术论文30余篇，其中SCI收录6篇，EI收录20余篇。
 
-                                                                       
+***
+                                                                
 教育经历
+
 2014 美国北卡罗来纳大学夏洛特 高级访问学者
+
 2012-2014中国科学院地理科学与资源研究所 北京合众思壮有限公司联合培养 入选北京市朝阳区“青年英才”计划
+
 2006-2009 中国科学院遥感应用研究所 博士
+
 2002-2005武汉大学 遥感信息工程学院 硕士
+
 1992-1996 成都理工大学 学士
 
                                                                        
 工作经历
 
 06/2009至今. 中国科学计算机网络信息中心科学数据中心 副研究员/大数据技术研究部主管
+
 06/2000-08/2006. 云南省基础地理信息中心工程师/开发部主管 
+
 01/1998-06/2000广州开思测绘软件有限公司工程师/软件开发部主管/副总经理 
+
 07/1996-01/1998广东省云浮市建设委员会 助理工程师
 
+***
                                                                        
 主持项目
-01/2014~12/2017，“数据密集型计算环境下的空间场景相似性搜索研究” 国家自然科学基金委面上项目
-01/2014~12/2014， “面向非常规突发事件应急管理时空大数据可视化服务研究”, 国家自然科学基金委“重大研究计划”培育项目
-01/2015~12/2016，“自主一体化云服务与管理平台”，国家火炬计划
-01/2014~12/2016, “数据共享工程子项目—数据可视化关键技术及典型应用”，中科院十二五信息化
-01/2014~12/2016，“高寒领域云-时空数据分析与可视化关键技术研究”，中科院科技领域云项目
+* 01/2014~12/2017，“数据密集型计算环境下的空间场景相似性搜索研究” 国家自然科学基金委面上项目
+* 01/2014~12/2014， “面向非常规突发事件应急管理时空大数据可视化服务研究”, 国家自然科学基金委“重大研究计划”培育项目
+* 01/2015~12/2016，“自主一体化云服务与管理平台”，国家火炬计划
+* 01/2014~12/2016, “数据共享工程子项目—数据可视化关键技术及典型应用”，中科院十二五信息化
+* 01/2014~12/2016，“高寒领域云-时空数据分析与可视化关键技术研究”，中科院科技领域云项目
 
 作为主要完成人参与项目
-01/2013~12/2015，“面向非常规突发事件应急管理云计算关键技术研究” 国家自然科学基金委重点项目
-01/2013~12/2015,“食品安全隐患信息收集及化学性污染预警评估模型研究及示范” 科技部科技支撑计划
-01/2014~12/2016, “食源性疾病主动监测溯源网络实验室协同性研究” 卫生部行业科研专项
 
-                                                                                                                                                 
+* 01/2013~12/2015，“面向非常规突发事件应急管理云计算关键技术研究” 国家自然科学基金委重点项目
+* 01/2013~12/2015,“食品安全隐患信息收集及化学性污染预警评估模型研究及示范” 科技部科技支撑计划
+* 01/2014~12/2016, “食源性疾病主动监测溯源网络实验室协同性研究” 卫生部行业科研专项
+
+***                                                                                                                                                 
 授课情况
 “时空数据分析与可视化”                    学时：40         课程类型：专业基础课
 授课时间：2014年春季学期/2015年春季学期         授课对象：中国科学院大学研究生
-
+***
 社会任职情况
-IEEE ACM CCF   高级会员
-中国系统工程学会  会员
-中国系统工程学会信息系统工程专业委员会  理事
-WAIM Big-EM workshop 2014 PC member
-ACM SIGSPATIAL EM-GIS workshop 2015 PC member，contactor
-Annual of GIS、《科研信息化技术与应用》 审稿人
-WHO’ Public Health Emergency Operations Centre Network 专家
-
+* IEEE ACM CCF   高级会员
+* 中国系统工程学会  会员
+* 中国系统工程学会信息系统工程专业委员会  理事
+* WAIM Big-EM workshop 2014 PC member
+* ACM SIGSPATIAL EM-GIS workshop 2015 PC member，contactor
+* Annual of GIS、《科研信息化技术与应用》 审稿人
+* WHO’ Public Health Emergency Operations Centre Network 专家
+***
 发表文章：
+
 Journal Paper：
 
 1.	Shuo Shang, Danhuai Guo,* Jiajun Liu, Jirong Wen, (2015) “Finding Regions of Interest using Location Based Social Media” Neurocomputing, 2015 Accepted, (SCI:2.1)
@@ -61,7 +73,9 @@ Journal Paper：
 10.	向雯婷，郭旦怀*,基于地名相似度算法与空间场景相似性评价的地址规范化研究, 科研信息化技术与应用，4(1), 2013
 11.	郭旦怀，崔伟宏, “面向实时交通信息提取的车辆轨迹数据挖掘”，武汉理工大学学报(交通科学与工程) 34（1），2009
 12.	郭旦怀，崔伟宏, “基于社会性软件和复杂信息系统的LBS服务体系研究”，计算机应用研究26（2），2009
+
 Selected Peer-reviewed Conference Paper：
+
 1.	X Xiao, Y Ge, Y Guo, D Guo, Y Shen, Y Zhou, J Li(2015), Automated Detection for Probable Homologous Foodborne Disease Outbreaks, PAKDD 2015, 563-575
 2.	Danhuai Guo, Yi Du(2015), “A visual platform for spatio-temporal data: a data intensive computation framework” Geoinformatics 2015, Wuhan China
 3.	Wenjuan Cui, Danhuai Guo*, (2015), “Vehicle Delay Series Forecast Based on Trajectories of GPS Tracked Cabs” Geoinformatics 2015, Wuhan China
@@ -86,9 +100,3 @@ PM2.5 Air Quality Index Prediction Using an Ensemble Learning Model. WAIM Worksh
 21.	Guo, D. (2008). Mining traffic condition from trajectories. 5th International Conference on Fuzzy Systems and Knowledge Discovery, Fuzzy System and Knowledge Discovery 2008, Jinan, Shandong, China
 22.	Guo, D. (2008). Trajectories Mining for Traffic Condition Renewing. Advanced Data Mining and Applications: 419-426.
 23.	Guo, D. and W. Cui (2007). Quickly location determination based on geographic keywords of natural language. Geoinformatics 2007. (Best Paper Nomination)
-
-
-
-
-
-
